@@ -33,7 +33,7 @@ The physics and destruction systems include:
 
 | Weapon | Gameplay role |
 | --- | --- |
-| **Rocket launcher** | Fire guided-by-aim projectiles at structures and other targets. |
+| **Rocket launcher** | Fire rockets in the direction of the crosshair. |
 | **Seismic charges** | Throw charges, place them on surfaces, then detonate the set together. |
 | **Railgun** | Fire a penetrating shot that can punch through structural pieces. |
 | **Bunker buster** | Mark a point on a surface for a delayed overhead strike. |
